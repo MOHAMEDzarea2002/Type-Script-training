@@ -55,3 +55,23 @@ let student1: student = {
 
 student1.display();
 
+ 
+// enums value constants
+enum Role {
+    ADMIN,
+    USER,
+    TEACHER
+}
+
+let role:Role = Role.USER 
+function greet(role:Role):void{
+    if (role == Role.ADMIN) {
+        console.log("Hello Admin");
+    } else if (role == Role.USER) {
+        console.log("Hello User");
+    } else {
+        console.log("Hello Teacher");
+    }
+}
+
+greet(role);

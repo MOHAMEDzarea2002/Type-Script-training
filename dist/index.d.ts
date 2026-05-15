@@ -14,4 +14,11 @@ interface student {
     display(): void;
 }
 declare let student1: student;
+declare enum Role {
+    ADMIN = 0,
+    USER = 1,
+    TEACHER = 2
+}
+declare let role: Role;
+declare function greet(role: Role): void;
 //# sourceMappingURL=index.d.ts.map

@@ -39,4 +39,24 @@ let student1 = {
     }
 };
 student1.display();
+// enums value constants
+var Role;
+(function (Role) {
+    Role[Role["ADMIN"] = 0] = "ADMIN";
+    Role[Role["USER"] = 1] = "USER";
+    Role[Role["TEACHER"] = 2] = "TEACHER";
+})(Role || (Role = {}));
+let role = Role.USER;
+function greet(role) {
+    if (role == Role.ADMIN) {
+        console.log("Hello Admin");
+    }
+    else if (role == Role.USER) {
+        console.log("Hello User");
+    }
+    else {
+        console.log("Hello Teacher");
+    }
+}
+greet(role);
 //# sourceMappingURL=index.js.map
