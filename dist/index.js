@@ -82,4 +82,53 @@ const obj = {
 obj.birthDate = 2004;
 obj.display();
 console.log(obj.birthDate);
+const ojs = {
+    name: "Zain",
+    age: 20,
+    courses: ["Math", "Science", "History"],
+    display() {
+        console.log(this.name, this.age, this.courses);
+    }
+};
+ojs.display();
+// add by using interface with obj
+ojs.birthDate = "2030";
+console.log(ojs.birthDate);
+// tuple
+let tuple = ["Zain", 20];
+console.log(tuple);
+// tuple in array
+let tupleArr = [["Zain", 20], ["Ali", 30]];
+console.log(tupleArr);
+// create obj by using omit
+const person1 = {
+    name: "Zain",
+    age: 20,
+    id: 1,
+};
+console.log(person1);
+const person2 = {
+    name: "Zain",
+};
+console.log(person2);
+const person3 = {
+    name: "Zain",
+    age: 20,
+    email: "[EMAIL_ADDRESS]",
+};
+console.log(person3);
+const person4 = {
+    name: "Zain",
+    age: 20,
+    email: "[EMAIL_ADDRESS]",
+};
+console.log(person4);
+const person5 = {
+    name: "Zain",
+    age: 20,
+    email: "[EMAIL_ADDRESS]",
+    model: "Toyota",
+    color: "Red",
+};
+console.log(person5);
 //# sourceMappingURL=index.js.map

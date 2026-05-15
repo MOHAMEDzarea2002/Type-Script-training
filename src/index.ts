@@ -97,7 +97,7 @@ const obj:{[key: string]: any} = {
     name: "Zain",
     age: 20,
     courses: ["Math", "Science", "History"],
-    display(): void {
+    display(): void {  
         console.log(this.name, this.age, this.courses);
     }
 }
@@ -105,3 +105,87 @@ obj.birthDate = 2004;
 obj.display();
 console.log(obj.birthDate);
 
+
+// using interface with obj
+interface User {
+    [key:string]:any
+    
+}
+const ojs:User={
+    name: "Zain",
+    age: 20,
+    courses: ["Math", "Science", "History"],
+    display(): void {  
+        console.log(this.name, this.age, this.courses);
+    }
+}
+
+ojs.display()
+// add by using interface with obj
+ojs.birthDate ="2030"
+console.log(ojs.birthDate)
+
+// tuple
+let tuple: [string, number] = ["Zain", 20];
+console.log(tuple);
+
+// tuple in array
+let tupleArr: [string, number][] = [["Zain", 20], ["Ali", 30]];
+console.log(tupleArr);
+
+// genecirs pick & omit & partial & record
+interface person {
+    name:string,
+    age:number,
+    email:string
+}
+interface PresonWithEmailOut extends Omit<person, "email">{
+    id:number
+}
+// create obj by using omit
+const person1:PresonWithEmailOut={
+    name: "Zain",
+    age: 20,
+    id: 1,
+}
+interface car {
+    model:string,
+    color:string,
+}
+
+console.log(person1);
+
+// using pick 
+interface PresonWithNameOut extends Pick<person, "name">{}
+const person2:PresonWithNameOut={
+    name: "Zain",
+}
+console.log(person2);
+
+// using partial 
+interface PresonWithPartialOut extends Partial<person>{}
+const person3:PresonWithPartialOut={
+    name: "Zain",
+    age: 20,
+    email: "[EMAIL_ADDRESS]",
+}
+console.log(person3);
+// using record
+interface PresonWithRecordOut extends Required<person> {}
+const person4:PresonWithRecordOut={
+    name: "Zain",
+    age: 20,
+    email: "[EMAIL_ADDRESS]",
+}
+console.log(person4);
+
+// using requird and partial
+interface PersonWithRequiredPartial extends Required<person> , Partial<car> {}
+const person5:PersonWithRequiredPartial={
+    name: "Zain",
+    age: 20,
+    email: "[EMAIL_ADDRESS]",
+    model: "Toyota",
+    color: "Red",
+}
+console.log(person5);
