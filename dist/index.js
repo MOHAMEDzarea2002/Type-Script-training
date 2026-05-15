@@ -1,0 +1,42 @@
+"use strict";
+let x = 20;
+let y = "hello";
+let z = true;
+console.log(x, y, z);
+function Add(a, b) {
+    return a + b;
+}
+console.log(Add(50, 20));
+let arry = [50, 20, 30, 40, 50];
+console.log(arry[0]);
+let s = [];
+s.push("Zain");
+s.push("Ali");
+s.push("Ahmed");
+s.push("Saad");
+s.push("Kamran");
+console.log(s);
+let a = "Ahmed";
+function w(a) {
+    return a;
+}
+w(a);
+const globs = (x, y) => {
+    if (typeof x == "number" && typeof y == "number") {
+        return x + y;
+    }
+    else {
+        return y;
+    }
+};
+console.log(globs(10, 20));
+let student1 = {
+    name: "Zain",
+    age: 0,
+    courses: ["Math", "Science", "History"],
+    display() {
+        console.log(this.name, this.age, this.courses);
+    }
+};
+student1.display();
+//# sourceMappingURL=index.js.map
