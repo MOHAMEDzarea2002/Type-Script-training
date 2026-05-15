@@ -36,7 +36,7 @@ const globs: (x: number | string, y: number | string) => number | string = (x, y
 }
 console.log(globs(10, 20))
 
-
+// interface
 interface student {
     name: string;
     age?: number;
