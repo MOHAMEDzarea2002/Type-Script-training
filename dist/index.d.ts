@@ -21,4 +21,10 @@ declare enum Role {
 }
 declare let role: Role;
 declare function greet(role: Role): void;
+declare const sum: <T>(num1: T, num2: number) => void;
+declare const numbers: Array<number>;
+declare const ID: <T>(id: T) => T;
+declare const obj: {
+    [key: string]: any;
+};
 //# sourceMappingURL=index.d.ts.map

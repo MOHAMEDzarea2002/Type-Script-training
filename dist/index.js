@@ -59,4 +59,27 @@ function greet(role) {
     }
 }
 greet(role);
+// generic in function
+const sum = (num1, num2) => {
+    // return num1 + num2
+};
+console.log(sum(5, 10));
+const numbers = [1, 2, 3];
+console.log(numbers);
+const ID = (id) => {
+    return id;
+};
+console.log(ID(10));
+// generics in object 
+const obj = {
+    name: "Zain",
+    age: 20,
+    courses: ["Math", "Science", "History"],
+    display() {
+        console.log(this.name, this.age, this.courses);
+    }
+};
+obj.birthDate = 2004;
+obj.display();
+console.log(obj.birthDate);
 //# sourceMappingURL=index.js.map

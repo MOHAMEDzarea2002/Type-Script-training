@@ -75,3 +75,33 @@ function greet(role:Role):void{
 }
 
 greet(role);
+
+
+// generic in function
+
+const sum = <T> (num1:T , num2:number)=>{
+    // return num1 + num2
+}
+console.log(sum<number>(5, 10))
+
+const numbers: Array<number> = [1, 2, 3]
+console.log(numbers)
+
+const ID = <T>(id: T) => {
+    return id
+}
+console.log(ID<number>(10))
+
+// generics in object 
+const obj:{[key: string]: any} = {
+    name: "Zain",
+    age: 20,
+    courses: ["Math", "Science", "History"],
+    display(): void {
+        console.log(this.name, this.age, this.courses);
+    }
+}
+obj.birthDate = 2004;
+obj.display();
+console.log(obj.birthDate);
+
